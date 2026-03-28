@@ -46,7 +46,7 @@ class SpreadLayout implements ILayout {
 
     // TODO: define arbitrary constants
     const miniumCardWidth = area.width * 0.4;
-    while (cardWidth < miniumCardWidth) {
+    while (cardWidth < miniumCardWidth && spaceWidth > 0 && numTiles > 1) {
       cardWidth += spaceWidth;
       numTiles -= 1;
     }

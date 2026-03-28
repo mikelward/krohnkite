@@ -388,7 +388,7 @@ class ColumnsLayout implements ILayout {
       idOnTarget = targetColumn.getWindowIdOnRight(center[0]);
     else idOnTarget = targetColumn.getWindowIdOnTop(center[1]);
     if (idOnTarget !== null) ctx.moveWindowByWinId(currentWindow, idOnTarget);
-    else {
+    else if (targetColumn.renderedWindowsIds.length > 0) {
       const targetId =
         targetColumn.renderedWindowsIds[
           targetColumn.renderedWindowsIds.length - 1
@@ -434,7 +434,7 @@ class ColumnsLayout implements ILayout {
       idOnTarget = targetColumn.getWindowIdOnRight(center[0]);
     else idOnTarget = targetColumn.getWindowIdOnTop(center[1]);
     if (idOnTarget !== null) ctx.moveWindowByWinId(currentWindow, idOnTarget);
-    else {
+    else if (targetColumn.renderedWindowsIds.length > 0) {
       const targetId =
         targetColumn.renderedWindowsIds[
           targetColumn.renderedWindowsIds.length - 1
