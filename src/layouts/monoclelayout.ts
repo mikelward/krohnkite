@@ -70,7 +70,7 @@ class MonocleLayout implements ILayout {
       // case Shortcut.Up:
       // case Shortcut.Left:
       case Shortcut.DWMLeft:
-      case Shortcut.FocusNext:
+      case Shortcut.FocusPrev:
       case Shortcut.FocusUp:
       case Shortcut.FocusLeft:
         ctx.cycleFocus(-1);
@@ -78,7 +78,7 @@ class MonocleLayout implements ILayout {
       // case Shortcut.Down:
       // case Shortcut.Right:
       case Shortcut.DWMRight:
-      case Shortcut.FocusPrev:
+      case Shortcut.FocusNext:
       case Shortcut.FocusDown:
       case Shortcut.FocusRight:
         ctx.cycleFocus(1);

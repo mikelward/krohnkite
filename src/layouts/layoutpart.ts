@@ -244,7 +244,7 @@ class RotateLayoutPart<T extends ILayoutPart> implements ILayoutPart {
         break;
       case 270:
         area = new Rect(area.y, area.x, area.height, area.width);
-        delta = new RectDelta(delta.north, delta.south, delta.east, delta.west);
+        delta = new RectDelta(delta.north, delta.south, delta.west, delta.east);
         break;
     }
 
@@ -261,7 +261,7 @@ class RotateLayoutPart<T extends ILayoutPart> implements ILayoutPart {
         delta = new RectDelta(delta.west, delta.east, delta.south, delta.north);
         break;
       case 270:
-        delta = new RectDelta(delta.north, delta.south, delta.east, delta.west);
+        delta = new RectDelta(delta.north, delta.south, delta.west, delta.east);
         break;
     }
     return delta;

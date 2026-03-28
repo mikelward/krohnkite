@@ -19,7 +19,7 @@
 // DEALINGS IN THE SOFTWARE.
 
 class FloatingLayout implements ILayout {
-  public static readonly id = "FloatingLayout ";
+  public static readonly id = "FloatingLayout";
   public static instance = new FloatingLayout();
 
   public readonly classID = FloatingLayout.id;

@@ -40,7 +40,7 @@ class LayoutStoreEntry {
     CONFIG.screenDefaultLayout.some((entry) => {
       let cfg = entry.split(":");
       const cfgLength = cfg.length;
-      if (cfgLength < 2 && cfgLength > 4) return false;
+      if (cfgLength < 2 || cfgLength > 4) return false;
       let cfgOutput = cfg[0];
       let cfgActivity = "";
       let cfgVDesktop = "";

@@ -54,20 +54,20 @@ const Shortcut = {
 
   Increase: 21,
   Decrease: 22,
-  ShiftIncrease: 22,
-  ShiftDecrease: 23,
+  ShiftIncrease: 23,
+  ShiftDecrease: 24,
 
-  ToggleFloat: 24,
-  ToggleFloatAll: 25,
-  SetMaster: 26,
-  NextLayout: 27,
-  PreviousLayout: 28,
-  SetLayout: 29,
+  ToggleFloat: 25,
+  ToggleFloatAll: 26,
+  SetMaster: 27,
+  NextLayout: 28,
+  PreviousLayout: 29,
+  SetLayout: 30,
 
-  Rotate: 30,
-  RotatePart: 31,
+  Rotate: 31,
+  RotatePart: 32,
 
-  ToggleDock: 32,
+  ToggleDock: 33,
 } as const;
 type Shortcut = (typeof Shortcut)[keyof typeof Shortcut];
 

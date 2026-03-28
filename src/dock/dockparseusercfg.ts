@@ -254,7 +254,7 @@ function parseSplittedUserCfg(
         case "hgh":
         case "vgv":
         case "vgh":
-        case "vgv":
+        case "hgv":
           value = validateNumber(splittedPart[1]);
           break;
         default:

@@ -113,7 +113,7 @@ class BTreeLayout implements ILayout {
   }
 
   public clone(): ILayout {
-    const other = new StackedLayout();
+    const other = new BTreeLayout();
     return other;
   }
 
